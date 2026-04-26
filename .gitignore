@@ -1,0 +1,47 @@
+# Vivado build artifacts
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.xpr
+*.jou
+*.log
+*.str
+*.dmp
+
+# Vivado generated folders
+.Xil/
+xsim.dir/
+webtalk/
+
+# Vivado implementation outputs
+*.bit
+*.ltx
+*.rpt
+*.xdc
+*.pb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env/
+venv/
+
+# R
+.Rhistory
+.RData
+*.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar.gz
+
+# Reports and spec PDFs (keep source code only)
+*.pdf
+*.docx
